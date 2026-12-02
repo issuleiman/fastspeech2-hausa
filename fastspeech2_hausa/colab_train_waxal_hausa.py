@@ -7,8 +7,8 @@ to your GitHub repository, and set `GITHUB_REPO_URL` below.
 # ==============================================================================
 # 1. CONFIGURATION (Edit GITHUB_REPO_URL before running in Colab)
 # ==============================================================================
-GITHUB_REPO_URL = "https://github.com/YOUR_USERNAME/YOUR_REPO.git"
-REPO_DIR = "code-switch-test"
+GITHUB_REPO_URL = "https://github.com/issuleiman/fastspeech2-hausa.git"
+REPO_DIR = "fastspeech2-hausa"
 PACKAGE_SUBDIR = "fastspeech2_hausa"  # Set to "" if fastspeech2_hausa/ is the repo root
 
 MAX_SAMPLES = 200          # Set to None to use the full hau_tts split
