@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+*.wav
+*.npy
+checkpoints/
+waxal_hausa_work/
+.pytest_cache/
+dist/
+build/
+*.egg-info/
